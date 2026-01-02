@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz App – Jotham Ifeanyi Okafor</title>
+  <meta name="description" content="A responsive Quiz App built with HTML, CSS, and JavaScript. Test your knowledge and track your score.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Quiz App</h1>
+    <p>Test your knowledge and track your score!</p>
+  </header>
+
+  <main>
+    <section class="quiz-container">
+      <div id="quiz">
+        <div id="question-container">
+          <div id="question">Question text will appear here</div>
+          <div id="answer-buttons" class="btn-container">
+            <!-- Buttons generated dynamically by JS -->
+          </div>
+        </div>
+      </div>
+
+      <div id="controls">
+        <button id="start-btn" class="btn">Start Quiz</button>
+        <button id="next-btn" class="btn hide next-btn">Next</button>
+      </div>
+
+      <div id="score-container" class="hide">
+        <h2>Your Score: <span id="score"></span></h2>
+        <button id="restart-btn" class="btn">Restart Quiz</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+  <p>&copy; <span id="year"></span> Jotham Ifeanyi Okafor. All rights reserved.</p>
+</footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
